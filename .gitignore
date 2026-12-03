@@ -1,0 +1,29 @@
+@"
+# Carpetas que Unity genera solo
+/[Ll]ibrary/
+/[Tt]emp/
+/[Oo]bj/
+/[Bb]uild/
+/[Bb]uilds/
+/[Ll]ogs/
+/[Uu]ser[Ss]ettings/
+/[Mm]emoryCaptures/
+
+# Visual Studio / Rider
+.vs/
+.idea/
+*.csproj
+*.sln
+*.slnx
+*.suo
+*.user
+*.userprefs
+*.pidb
+*.booproj
+
+# Varios
+*.apk
+*.unitypackage
+.DS_Store
+/Capturas/
+"@ | Set-Content -Encoding ascii .gitignore
